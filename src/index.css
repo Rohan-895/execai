@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -118,7 +118,7 @@ body[data-fontsize="large"] * {
   font-size: 16px !important;
 }
 
-/* Exceptions — don't scale these */
+/* Exceptions â€” don't scale these */
 body[data-fontsize="small"] h1,
 body[data-fontsize="medium"] h1,
 body[data-fontsize="large"] h1 { font-size: unset !important; }
@@ -157,13 +157,13 @@ body[data-theme="light"] {
   background-color: var(--bg-primary);
 }
 
-/* ── Scrollbar ── */
+/* â”€â”€ Scrollbar â”€â”€ */
 ::-webkit-scrollbar { width: 4px; height: 4px; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.3); border-radius: 4px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
 
-/* ── Base card ── */
+/* â”€â”€ Base card â”€â”€ */
 .card {
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -183,7 +183,7 @@ body[data-theme="light"] {
   transform: translateY(-2px);
 }
 
-/* ── Section header label style ── */
+/* â”€â”€ Section header label style â”€â”€ */
 .section-label {
   font-size: 11px;
   font-weight: 600;
@@ -192,7 +192,7 @@ body[data-theme="light"] {
   color: var(--text-secondary);
 }
 
-/* ── Trend badge ── */
+/* â”€â”€ Trend badge â”€â”€ */
 .badge-up {
   background: rgba(34, 197, 94, 0.12);
   color: #22C55E;
@@ -229,7 +229,7 @@ body[data-theme="light"] {
   gap: 3px;
 }
 
-/* ── Button ── */
+/* â”€â”€ Button â”€â”€ */
 .btn-primary {
   background: var(--accent);
   color: #fff;
@@ -264,7 +264,7 @@ body[data-theme="light"] {
 }
 .btn-ghost:hover { background: var(--bg-hover); color: var(--text-primary); }
 
-/* ── Recharts overrides ── */
+/* â”€â”€ Recharts overrides â”€â”€ */
 .recharts-text {
   fill: #64748B !important;
   font-size: 11px !important;
@@ -280,7 +280,7 @@ body[data-theme="light"] {
   z-index: 50;
 }
 
-/* ── Animations ── */
+/* â”€â”€ Animations â”€â”€ */
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(12px); }
   to   { opacity: 1; transform: translateY(0); }
@@ -418,7 +418,7 @@ body[data-theme="light"] {
   display: flex;
   flex: 1;
   overflow: hidden;
-  min-height: 0; /* CRITICAL � prevents overflow */
+  min-height: 0; /* CRITICAL — prevents overflow */
   background: transparent;
   color: #F1F5F9;
 }
@@ -440,7 +440,7 @@ body[data-theme="light"] {
   min-height: 0; /* CRITICAL */
 }
 
-/* Messages area � scrollable */
+/* Messages area — scrollable */
 .messages-area {
   flex: 1;
   overflow-y: auto;
@@ -448,7 +448,7 @@ body[data-theme="light"] {
   min-height: 0; /* CRITICAL */
 }
 
-/* Input bar � always pinned to bottom */
+/* Input bar — always pinned to bottom */
 .chat-input-bar {
   flex-shrink: 0; /* NEVER shrink */
   padding: 16px 24px;
