@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ExecAI - AI-Powered Executive Command Center for Enterprise Decision Intelligence. Real-time project analytics, risk assessment, and AI-driven strategic recommendations." />
+    <meta name="theme-color" content="#0a0a0f" />
+    <title>ExecAI | AI Executive Command Center</title>
+  </head>
+  <body>
+    <script>
+      // Apply theme immediately to prevent blank flash
+      (function() {
+        var theme = localStorage.getItem('execai_theme') || 'dark';
+        document.body.setAttribute('data-theme', theme);
+        var fontsize = localStorage.getItem('execai_fontsize') || 'medium';
+        document.body.setAttribute('data-fontsize', fontsize);
+        var accent = localStorage.getItem('execai_accent');
+        if (accent && !accent.startsWith('var(')) {
+          document.documentElement.style.setProperty('--accent', accent);
+        }
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
