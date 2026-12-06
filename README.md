@@ -420,18 +420,14 @@ Light Mode
 Dark Mode
 ```
 
-Example:
 
-```markdown
-![ExecAI Dashboard](./public/screenshots/dashboard.png)
-```
 
 ---
 
 ## 🌐 Live Demo
 
 **Live Demo:**
-`YOUR_VERCEL_URL`
+https://project-mii83.vercel.app/login
 
 **Source Code:**
 https://github.com/Rohan-895/execai
@@ -461,17 +457,3 @@ This project is developed for educational, internship, and demonstration purpose
 
 ```
 
-### One important thing, Rohan
-
-Your repository currently describes itself only as a **“React + Vite” template** and has no repository description, website, or topics.
-
-After replacing the README, also change the GitHub repository's **About** section to:
-
-> **AI-powered Executive Intelligence Platform for business analytics, conversational AI, risk analysis, and automated executive reporting.**
-
-And add topics such as:
-
-`react` `ai` `llm` `groq` `supabase` `tailwindcss` `business-intelligence` `dashboard` `artificial-intelligence` `machine-learning` `vite`
-
-That will make someone opening your GitHub immediately understand that this is a **substantial AI product**, rather than a Vite starter project.
-```
